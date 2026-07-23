@@ -1,0 +1,6 @@
+*.mp4
+*.avi
+workout_log.json
+__pycache__/
+venv/
+.vscode/
